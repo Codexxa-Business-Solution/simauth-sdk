@@ -1,0 +1,40 @@
+{
+  "name": "simauth-sdk",
+  "version": "1.0.0",
+  "description": "AI-powered scenario authoring tool for training simulators - LLM-generated branching scenarios, SCORM/xAPI export, Unity/Unreal/WebGL integration",
+  "keywords": ["simulator", "authoring", "AI", "scenario", "training", "SCORM", "xAPI", "branching", "GPT-4", "codexxa"],
+  "homepage": "https://codexxa.in/simulator-development",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/simauth-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/simauth/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": [
+    "numpy>=1.26.0",
+    "pydantic>=2.5.0",
+    "openai>=1.10.0",
+    "anthropic>=0.18.0",
+    "httpx>=0.27.0"
+  ],
+  "extras_require": {
+    "openai": ["openai>=1.10.0"],
+    "anthropic": ["anthropic>=0.18.0"],
+    "azure": ["azure-openai>=1.0.0"],
+    "ollama": ["httpx>=0.27.0"],
+    "scorm": ["zipfile36>=0.3.1"],
+    "unity": ["pyyaml>=6.0"],
+    "unreal": ["pyyaml>=6.0"],
+    "all": ["openai>=1.10.0", "anthropic>=0.18.0", "azure-openai>=1.0.0", "zipfile36>=0.3.1", "pyyaml>=6.0"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/simauth-sdk"},
+  "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education :: Computer Aided Instruction",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+  ]
+}
